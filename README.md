@@ -16,7 +16,7 @@ and `friendly_name`. Override both substitutions for each physical bulb:
 .venv/bin/esphome \
   -s node_name gx53-01 \
   -s friendly_name "GX53 01" \
-  run gx53-test.yaml --device 192.168.13.75
+  run gx53-test.yaml --device 192.0.2.10
 ```
 
 `node_name` controls the ESPHome hostname and MQTT topic prefix. It must be
@@ -28,7 +28,7 @@ Use `--no-logs` when provisioning several bulbs and a log tail is not needed:
 .venv/bin/esphome \
   -s node_name gx53-01 \
   -s friendly_name "GX53 01" \
-  run gx53-test.yaml --device 192.168.13.75 --no-logs
+  run gx53-test.yaml --device 192.0.2.10 --no-logs
 ```
 
 ## Updating bulbs over the air
@@ -40,7 +40,7 @@ firmware, rebuilds the UF2 with only the OTA part (about 1 MB, verified to
 match the official payload) and uploads that:
 
 ```sh
-tools/ota-upload.sh gx53-01 "GX53 01" 192.168.13.75
+tools/ota-upload.sh gx53-01 "GX53 01" 192.0.2.10
 ```
 
 If an upload fails, wait at least 90 seconds before retrying: the bulb keeps
