@@ -3,6 +3,17 @@
 ESPHome firmware for a Tuya/BK7231N GX53 RGB+CCT bulb using a BP5768 LED
 driver through ESPHome's compatible BP5758D component.
 
+## Setup
+
+ESPHome is pinned in `requirements.txt` (Renovate keeps it current):
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+Re-run the `pip install` after the pin changes.
+
 ## Local configuration
 
 Copy `secrets.yaml.example` to `secrets.yaml` and set the local Wi-Fi,
